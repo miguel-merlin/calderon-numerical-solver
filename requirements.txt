@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+meshpy
+scikit-image
